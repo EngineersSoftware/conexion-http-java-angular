@@ -9,7 +9,7 @@ export interface Tarea {
 @Injectable({ providedIn: 'root' })
 export class TareaService {
   private http = inject(HttpClient);
-  private url = '/api/tareas';
+  private url = 'http://localhost:8080/api/tareas';
 
   listar() {
     return this.http.get<Tarea[]>(this.url);
