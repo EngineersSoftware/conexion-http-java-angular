@@ -1,0 +1,24 @@
+<main>
+  <h1>Mis tareas</h1>
+  <p>Tienes {{ total() }} tareas</p>
+
+  <div class="nueva">
+    <input #campo placeholder="Escribe una tarea" (keyup.enter)="agregar(campo)" />
+    <button (click)="agregar(campo)">Agregar</button>
+  </div>
+
+  @if (error()) {
+    <p class="error">{{ error() }}</p>
+  }
+
+  <ul>
+    @for (t of tareas(); track t.id) {
+      <li>
+        <span>{{ t.titulo }}</span>
+        <button (click)="borrar(t.id)">Borrar</button>
+      </li>
+    } @empty {
+      <li>No hay tareas</li>
+    }
+  </ul>
+</main>

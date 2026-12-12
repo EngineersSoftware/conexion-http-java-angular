@@ -1,0 +1,7 @@
+main { max-width: 420px; margin: 40px auto; font-family: system-ui, sans-serif; }
+.nueva { display: flex; gap: 8px; }
+input { flex: 1; padding: 8px; }
+button { padding: 8px 12px; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #ddd; }
+.error { color: #b00020; }
